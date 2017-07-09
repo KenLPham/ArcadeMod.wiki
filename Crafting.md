@@ -1,7 +1,8 @@
 # Crafting
 ## Blocks
 ### Snake Arcade Machine
-![](https://github.com/KenLPham/ArcadeMod/blob/wiki/snake_machine_crafting.png)
+![Snake Arcade Machine Crafting Recipe](https://github.com/KenLPham/ArcadeMod/blob/wiki/snake_machine_crafting.png)
+
 **Materials Needed**
 * 5x Black Wool
 * 2x White Wool
@@ -10,6 +11,7 @@
 
 ## Items
 ### Coin
-[img]
+![Coin Crafting Recipe](https://github.com/KenLPham/ArcadeMod/blob/wiki/coin_crafting.png)
+
 **Materials Needed**
 * 4x Gold Nuggets
