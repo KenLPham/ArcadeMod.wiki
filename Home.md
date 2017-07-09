@@ -1,1 +1,1 @@
-Arcade Mod Wiki
+![](https://github.com/KenLPham/ArcadeMod/blob/wiki/logo.png)
