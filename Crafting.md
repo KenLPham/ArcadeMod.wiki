@@ -1,5 +1,5 @@
 # Crafting
-## Arcade Machines
+## Blocks
 ### Snake Arcade Machine
 [img]
 **Materials Needed**
@@ -8,6 +8,7 @@
 * 1x Redstone Dust
 * 1x Glass Pane
 
+## Items
 ### Coin
 [img]
 **Materials Needed**
