@@ -1,4 +1,3 @@
-# Crafting
 ## Blocks
 ### Snake Arcade Machine
 ![Snake Arcade Machine Crafting Recipe](https://github.com/KenLPham/ArcadeMod/blob/wiki/snake_machine_crafting.png)
