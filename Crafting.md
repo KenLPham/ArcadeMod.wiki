@@ -1,7 +1,7 @@
 # Crafting
 ## Blocks
 ### Snake Arcade Machine
-[img]
+![](https://github.com/KenLPham/ArcadeMod/blob/wiki/snake_machine_crafting.png)
 **Materials Needed**
 * 5x Black Wool
 * 2x White Wool
