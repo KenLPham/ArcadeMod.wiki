@@ -1,6 +1,7 @@
 ## Blocks
 ### Snake Arcade Machine
 **Mod Version: 0.2.16+**
+
 ![Snake Arcade Machine Crafting Recipe](https://github.com/KenLPham/ArcadeMod/blob/wiki/snake_machine_crafting.png)
 
 **Materials Needed**
@@ -11,6 +12,7 @@
 
 ### Tetris Arcade Machine
 **Mod Version: 1.2.0+**
+
 ![Tetrominoes Arcade Machine Crafting Recipe](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/tetrominoes_crafting.png)
 
 **Materials Needed**
@@ -21,6 +23,7 @@
 ## Items
 ### Coin
 **Mod Version: 0.2.4+**
+
 ![Coin Crafting Recipe](https://github.com/KenLPham/ArcadeMod/blob/wiki/coin_crafting.png)
 
 **Materials Needed**
@@ -28,6 +31,7 @@
 
 ### Gold Nugget
 **Mod Version: 0.2.16+**
+
 ![Gold Nugget Crafting Recipe](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/ticket_crafting-temp.png)
 
 **Materials Needed**
