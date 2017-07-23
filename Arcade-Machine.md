@@ -1,4 +1,4 @@
-## Snake Cabinet
+## Snake Machine
 ### Block Model
 **Mod Version: 0.2.1+**
 ![model 0.2.1+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/snake_machine-ingame.png)
@@ -8,5 +8,20 @@
 ![gui 0.2.1+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/snake_gui.png)
 
 ### Information
+**Mod Version: 0.2.1+**
 Cost: 1 Coin
 Reward: 1 Ticket per 10 points
+
+## Tetris Machine
+### Block Model
+**Mod Version: 1.2.0+**
+![model 1.2.0+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/tetrominoes_machine.png)
+
+### GUI
+**Mod Version: 1.2.0+**
+![gui 1.2.0+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/tetrominoes_gui.png)
+
+### Information
+**Mod Version: 1.2.0+**
+Cost: 2 Coins
+Reward: 1 Ticket per 1 Row
