@@ -9,9 +9,8 @@
 
 ### Information
 **Mod Version: 0.2.1+**
-
-Cost: 1 Coin
-Reward: 1 Ticket per 10 points
+* Cost: 1 Coin
+* Reward: 1 Ticket per 10 points
 
 
 ## Tetris Machine
@@ -25,6 +24,5 @@ Reward: 1 Ticket per 10 points
 
 ### Information
 **Mod Version: 1.2.0+**
-
-Cost: 2 Coins
-Reward: 1 Ticket per 1 Row
+* Cost: 2 Coins
+* Reward: 1 Ticket per 1 Row
