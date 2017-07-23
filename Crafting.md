@@ -10,6 +10,8 @@
 * 1x Redstone Dust
 * 1x Glass Pane
 
+***
+
 ### Tetris Arcade Machine
 **Mod Version: 1.2.0+**
 
@@ -28,6 +30,8 @@
 
 **Materials Needed**
 * 4x Gold Nuggets
+
+***
 
 ### Gold Nugget
 **Mod Version: 0.2.16+**
