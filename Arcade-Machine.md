@@ -12,6 +12,7 @@
 Cost: 1 Coin
 Reward: 1 Ticket per 10 points
 
+
 ## Tetris Machine
 ### Block Model
 **Mod Version: 1.2.0+**
