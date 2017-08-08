@@ -1,6 +1,6 @@
 ## Snake Machine
 ### Block Model
-**Mod Version: 0.2.1+**
+**Mod Version: 0.2.1-1.3.3**
 ![model 0.2.1+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/snake_machine-ingame.png)
 
 ### GUI
@@ -16,7 +16,7 @@
 
 ## Tetris Machine
 ### Block Model
-**Mod Version: 1.2.0+**
+**Mod Version: 1.2.0-1.3.3**
 ![model 1.2.0+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/tetrominoes_machine.png)
 
 ### GUI
