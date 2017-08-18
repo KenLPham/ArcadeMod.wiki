@@ -2,7 +2,7 @@
 ### Snake Arcade Machine
 **Mod Version: 0.2.16+**
 
-![Snake Arcade Machine Crafting Recipe](https://github.com/KenLPham/ArcadeMod/blob/wiki/snake_machine_crafting.png)
+![Snake Arcade Machine Crafting Recipe](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/snake_crafting-1.3.3.png)
 
 **Materials Needed**
 * 5x Black Wool
@@ -15,10 +15,22 @@
 ### Tetris Arcade Machine
 **Mod Version: 1.2.0+**
 
-![Tetrominoes Arcade Machine Crafting Recipe](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/tetrominoes_crafting.png)
+![Tetrominoes Arcade Machine Crafting Recipe](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/tetris_crafting-1.3.3.png)
 
 **Materials Needed**
 * 7x Blue Wool
+* 1x Redstone Dust
+* 1x Glass Pane
+
+***
+
+### Prize Counter
+**Mod Version: 1.3.4+**
+
+![Prize Counter Crafting Recipe](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/prize_counter-crafting1.3.4.png)
+
+**Materials Needed**
+* 7x Iron Ingot
 * 1x Redstone Dust
 * 1x Glass Pane
 
