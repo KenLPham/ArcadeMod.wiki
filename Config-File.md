@@ -14,3 +14,15 @@ This option lets you choose if the machines need redstone to power the machine. 
 **Mod Version: 0.2.13**
 
 This option lets you disable the update notification in chat when you enter a world. Default: false
+
+### Prize List
+**Mod Version: 1.3.4**
+
+Add Items to the Prize Counter.
+
+_If you add or remove an item, you have to change the 'total' number that's at the bottom of the prize list_
+To do this, just get the highest number on the list (Ex: 6) and add one (Ex: 6 + 1 = 7)
+
+To add an item to the prize list follow this format
+S:_ID_=_modid_:_item_:_cost_
+Example: S:7=minecraft:iron_ingot:20
