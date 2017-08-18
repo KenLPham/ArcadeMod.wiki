@@ -33,8 +33,8 @@
 
 ***
 
-### Gold Nugget
-**Mod Version: 0.2.16-1.3.0**
+### Gold Nugget (DEPRECATED as of 1.3.4)
+**Mod Version: 0.2.16-1.3.4**
 
 ![Gold Nugget Crafting Recipe](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/ticket_crafting-temp.png)
 
