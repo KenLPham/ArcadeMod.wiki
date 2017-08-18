@@ -10,4 +10,4 @@
 ### Information
 **Mod Version: 1.3.4+**
 * Prize List
- * Creeper Plushie
+  * Creeper Plushie
