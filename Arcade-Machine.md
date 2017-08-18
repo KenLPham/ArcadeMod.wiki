@@ -1,7 +1,11 @@
 ## Snake Machine
 ### Block Model
-**Mod Version: 0.2.1-1.3.3**
-![model 0.2.1+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/snake_machine-ingame.png)
+**Mod Version: 1.3.3+**
+![model 1.3.3](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/snake_machine-1.3.3.png)
+<details>
+<summary>**Mod Version: 0.2.1-1.3.3**</summary>
+![model 0.2.1](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/snake_machine-ingame.png)
+</details>
 
 ### GUI
 **Mod Version: 0.2.0+**
