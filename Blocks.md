@@ -5,7 +5,7 @@
 
 ### GUI
 **Mod Version: 1.3.4+**
-![gui 1.3.4](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/snake_gui.png)
+![gui 1.3.4](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/prize_count-gui-1.3.0.png)
 
 ### Information
 * Prize List
@@ -16,3 +16,23 @@
   * Gold Ingot [Cost: 96 Tickets]
   * Ender Pearl [Cost: 16 Tickets]
   * Ender Eye [Cost: 32 Tickets]
+
+***
+
+## Creeper Plushie
+### Block Model
+**Mod Version: 1.0.5+**
+![model 1.0.5](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/creeper_plushie-1.0.5.png)
+
+### Information
+* Right clicking the model plays a creeper sound
+
+***
+
+## Pig Plushie
+### Block Model
+**Mod Version: 1.3.0+**
+![model 1.3.0](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/pig_plushie-1.3.0.png)
+
+### Information
+* Right clicking the model plays a pig sound
