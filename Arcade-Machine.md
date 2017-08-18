@@ -20,8 +20,12 @@
 
 ## Tetris Machine
 ### Block Model
-**Mod Version: 1.2.0-1.3.3**
-![model 1.2.0+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/tetrominoes_machine.png)
+**Mod Version: 1.3.3+**
+![model 1.3.3](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/tetris_machine-1.3.3.png)
+<details>
+<summary>Mod Version: 1.2.0-1.3.3</summary>
+<img src="https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/tetrominoes_machine.png"></img>
+</details>
 
 ### GUI
 **Mod Version: 1.2.0+**
