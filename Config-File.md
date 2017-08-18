@@ -24,5 +24,6 @@ _If you add or remove an item, you have to change the 'total' number that's at t
 To do this, just get the highest number on the list (Ex: 6) and add one (Ex: 6 + 1 = 7)
 
 To add an item to the prize list follow this format
+
 S:_ID_=_modid_:_item_:_cost_
 Example: S:7=minecraft:iron_ingot:20
