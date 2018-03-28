@@ -36,6 +36,8 @@
 * Cost: 2 Coins
 * Reward: 1 Ticket per 1 Row
 
+***
+
 ## Pac-Man Machine
 ### Block Model
 **Mod Version: 2.0.0+**
