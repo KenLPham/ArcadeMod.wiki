@@ -35,3 +35,17 @@
 **Mod Version: 1.2.0+**
 * Cost: 2 Coins
 * Reward: 1 Ticket per 1 Row
+
+## Pac-Man Machine
+### Block Model
+**Mod Version: 2.0.0+**
+![model 2.0.0+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/pacman_machine-2.0.0.png)
+
+### GUI
+**Mod Version: 2.0.0+**
+![gui 2.0.0+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/pacman_gui-2.0.0.png)
+
+### Information
+**Mod Version: 2.0.0+**
+* Cost: 4 Coins
+* Reward 1 ticket per 80 points
