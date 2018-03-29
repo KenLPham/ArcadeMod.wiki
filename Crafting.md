@@ -45,6 +45,18 @@
 
 ***
 
+### Pac-Man Arcade Machine
+**Mod Version: 2.0.0+**
+
+![Pac-Man Arcade Machine Crafting Recipe](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/pacman_crafting-2.0.0.png)
+
+**Materials Needed**
+* 6x Yellow Wool
+* 1x Redstone Dust
+* 1x Glass Pane
+
+***
+
 ### Gold Nugget (DEPRECATED as of 1.3.4)
 **Mod Version: 0.2.16-1.3.4**
 
