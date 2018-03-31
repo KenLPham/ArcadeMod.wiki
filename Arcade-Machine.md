@@ -50,4 +50,4 @@
 ### Information
 **Mod Version: 2.0.0+**
 * Cost: 4 Coins
-* Reward 1 ticket per 80 points
+* Reward 1 ticket per 200 points
