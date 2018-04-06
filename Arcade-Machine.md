@@ -48,6 +48,25 @@
 ![gui 2.0.0+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/pacman_gui-2.0.0.png)
 
 ### Information
-**Mod Version: 2.0.0+**
+**Mod Version: 2.0.1+**
 * Cost: 4 Coins
 * Reward 1 ticket per 200 points
+<summary>Mod Version: 2.0.0</summary>
+* Reward 1 ticket per 80 points
+</details>
+
+***
+
+## Pong Machine
+### Block Model
+**Mod Version: 2.1.0+**
+![model 2.1.0](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/pong_machine-2.1.0.png)
+
+### GUI
+**Mod Version: 2.1.0+**
+![gui 2.1.0+](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/pong_gui-2.1.0.png)
+
+### Information
+**Mod Version: 2.1.0+**
+* Cost: 1 Coin
+* Reward: 10 tickets for winning
