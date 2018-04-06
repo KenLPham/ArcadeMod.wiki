@@ -36,6 +36,19 @@
 
 ***
 
+### Pong Arcade Machine
+**Mod Version: 2.1.0+**
+
+![Pong Arcade Machine Crafting Recipe](https://raw.githubusercontent.com/KenLPham/ArcadeMod/wiki/pong_crafting-2.1.0.png)
+
+**Materials Needed**
+* 4x Any Wooden Planks
+* 3x Yellow Wool
+* 1x Redstone Dust
+* 1x Glass Pane
+
+***
+
 ### Prize Counter
 **Mod Version: 1.3.4+**
 
