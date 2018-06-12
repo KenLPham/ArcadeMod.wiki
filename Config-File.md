@@ -16,7 +16,7 @@ This option lets you choose if the machines need redstone to power the machine. 
 This option lets you disable the update notification in chat when you enter a world. Default: false
 
 ### Prize List
-**Mod Version: 1.3.4**
+**Mod Version: 1.3.4-2.1.2**
 
 Add Items to the Prize Counter.
 
