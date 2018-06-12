@@ -1,0 +1,1 @@
+The prize counter is a block that allows players to purchase items for tickets. The items that players can purchase can be altered through a JSON file located in .minecraft/arcademod.
