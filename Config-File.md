@@ -11,7 +11,7 @@ This option allows you to disable the need to use coins to be able to play on th
 This option lets you choose if the machines need redstone to power the machine. Default: false
 
 ### Disable Update Notification
-**Mod Version: 0.2.13**
+**Mod Version: 0.2.13+**
 
 This option lets you disable the update notification in chat when you enter a world. Default: false
 
